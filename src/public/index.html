@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Library System</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app-container">
+    <h1>Library System</h1>
+
+    <!-- ========== LOGIN PAGE (only visible when logged out) ========== -->
+    <div id="login-page">
+        <section id="login-section">
+            <h2>Login</h2>
+            <label>
+                Username:
+                <input id="username" placeholder="Username" data-cy="username-input" />
+            </label>
+            <br/>
+            <label>
+                Password:
+                <input id="password" type="password" placeholder="Password" data-cy="password-input" />
+            </label>
+            <br/>
+            <button id="login-btn" data-cy="login-btn">Login</button>
+            <p id="login-error" data-cy="login-error"></p>
+        </section>
+    </div>
+
+    <!-- ========== APP PAGE (only visible when logged in) ========== -->
+    <div id="app-page" style="display: none;">
+
+        <!-- Top bar: current user + logout -->
+        <section id="session-section">
+            <h2>Session</h2>
+            <p>
+                Logged in as:
+                <span id="current-user" data-cy="current-user"></span>
+            </p>
+            <button id="logout-btn" data-cy="logout-btn">Logout</button>
+            <p id="login-status" data-cy="login-status"></p>
+        </section>
+
+        <hr/>
+
+        <!-- ========== Books Section ========== -->
+        <section id="books-section">
+            <h2>Books</h2>
+            <button id="refresh-books" data-cy="refresh-books-btn">Refresh Books</button>
+            <table id="books-table" border="1" data-cy="books-table">
+                <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Title</th>
+                    <th>Status</th>
+                    <th>Queue Status</th>
+                    <th>Actions</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <hr/>
+
+        <!-- ========== Borrowed Books Section ========== -->
+        <section id="borrowed-section">
+            <h2>My Borrowed Books</h2>
+            <p>
+                Borrowed count:
+                <span id="borrowed-count" data-cy="borrowed-count">0</span>
+            </p>
+            <button id="refresh-borrowed" data-cy="refresh-borrowed-btn">
+                View My Borrowed Books
+            </button>
+            <pre id="borrowed-summary" data-cy="borrowed-summary"></pre>
+        </section>
+
+        <hr/>
+
+        <!-- ========== Notifications Section ========== -->
+        <section id="notifications-section">
+            <h2>Notifications</h2>
+            <button id="check-notifications" data-cy="check-notifications-btn">
+                Check Notifications
+            </button>
+            <pre id="notifications" data-cy="notifications-output"></pre>
+        </section>
+
+        <hr/>
+
+        <!-- ========== Messages Section ========== -->
+        <section id="messages-section">
+            <h2>Messages</h2>
+            <pre id="messages" data-cy="messages-output"></pre>
+        </section>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

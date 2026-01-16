@@ -1,0 +1,29 @@
+{
+  "name": "a1-nguyen-xuan-101228417",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "cypress:run": "cypress run",
+    "cypress:open": "cypress open",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XuanNguyenCU/A1-Nguyen-Xuan-101228417.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/XuanNguyenCU/A1-Nguyen-Xuan-101228417/issues"
+  },
+  "homepage": "https://github.com/XuanNguyenCU/A1-Nguyen-Xuan-101228417#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "cypress": "^15.7.0"
+  }
+}
